@@ -1,42 +1,141 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #f8ffae 0%, #43c6ac 100%);
+    min-height: 100vh;
 }
 
 .logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
+    height: 6em;
+    padding: 1.5em;
+    will-change: filter;
+    transition: filter 300ms;
 }
+
 .logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
+    filter: drop-shadow(0 0 2em #646cffaa);
 }
+
 .logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+    filter: drop-shadow(0 0 2em #61dafbaa);
 }
 
 @keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+    a:nth-of-type(2) .logo {
+        animation: logo-spin infinite 20s linear;
+    }
 }
 
 .card {
-  padding: 2em;
+    padding: 2em;
 }
 
-.read-the-docs {
-  color: #888;
+.read-the-docs {}
+
+
+/* Custom styles for Fun Facts UI */
+
+.header {
+    background: #43c6ac;
+    color: #fff;
+    padding: 1.5rem 0 1rem 0;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 2px 8px rgba(67, 198, 172, 0.15);
+}
+
+.subtitle {
+    color: #f8ffae;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.counter-section {
+    margin-bottom: 1rem;
+}
+
+.count-btn {
+    background: #f7971e;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 2rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(247, 151, 30, 0.15);
+    transition: background 0.2s;
+}
+
+.count-btn:hover {
+    background: #ffd200;
+    color: #43c6ac;
+}
+
+.fact-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(67, 198, 172, 0.15);
+    padding: 2rem 2.5rem;
+    max-width: 500px;
+    width: 100%;
+}
+
+.fact-content {
+    min-height: 60px;
+    margin-bottom: 1rem;
+}
+
+.fact-text {
+    color: #43c6ac;
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+.loading {
+    color: #f7971e;
+    font-size: 1.1rem;
+}
+
+.fetch-btn {
+    background: #43c6ac;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(67, 198, 172, 0.15);
+    transition: background 0.2s;
+}
+
+.fetch-btn:hover {
+    background: #f7971e;
+    color: #fff;
+}
+
+.footer {
+    margin-top: 2rem;
+    padding: 1rem 0;
+    background: #f8ffae;
+    color: #43c6ac;
+    border-radius: 24px 24px 0 0;
+    font-size: 1rem;
+    box-shadow: 0 -2px 8px rgba(67, 198, 172, 0.10);
 }
